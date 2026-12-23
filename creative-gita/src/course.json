@@ -1,0 +1,125 @@
+{
+  "data": [
+    [
+      "Mind",
+      "#00dfea",
+      "Imagination|Observation|Curiosity|Creative thinking|Critical thinking|Visual perception|Cognitive psychology|Emotional intelligence|Concept development|Semiotics|Cultural understanding|Design thinking|Creative problem-solving|Ethics and originality|AI creative direction"
+    ],
+    [
+      "Form",
+      "#00a9ef",
+      "Point and line|Shape|Geometry|Volume|Silhouette|Proportion|Scale|Anatomy|Organic form|Geometric form|Abstraction|Typography|Spatial structure|Character design|Product form"
+    ],
+    [
+      "Colour",
+      "#50df00",
+      "Hue|Saturation|Value|Colour wheel|Colour harmony|Complementary colours|Analogous colours|Monochromatic palettes|Colour contrast|Colour psychology|Cultural symbolism|Colour temperature|Colour grading|Colour accessibility"
+    ],
+    [
+      "Texture",
+      "#ffe000",
+      "Surface qualities|Material properties|Visual texture|Tactile texture|Organic texture|Geometric patterns|Repetition|Roughness|Gloss and reflection|Transparency|Material rendering|Digital textures|Texture scale"
+    ],
+    [
+      "Animation",
+      "#ff9000",
+      "Timing and spacing|Squash and stretch|Anticipation|Staging|Straight ahead and pose to pose|Follow-through and overlapping action|Slow in and slow out|Arcs|Secondary action|Exaggeration|Solid drawing|Appeal|Motion rhythm|Motion storytelling"
+    ],
+    [
+      "Light",
+      "#ff2587",
+      "Light direction|Light intensity|Light quality|Hard and soft light|Shadows|Highlights|Reflection|Refraction|Colour temperature|Three-point lighting|Natural lighting|Cinematic lighting|Atmospheric lighting|Exposure"
+    ],
+    [
+      "Composition",
+      "#ed00ee",
+      "Balance|Visual hierarchy|Gestalt principles|Rule of thirds|Golden ratio|Negative space|Perspective|Framing|Focal point|Rhythm and repetition|Unity and variety|Contrast|Alignment|Visual storytelling|Grid systems"
+    ]
+  ],
+  "lessons": {
+    "0.0": [
+      [
+        "Think beyond the obvious",
+        "Explore unconventional possibilities before choosing a concept."
+      ],
+      [
+        "Mental imagery",
+        "Visualise an idea before producing it."
+      ],
+      [
+        "Association",
+        "Connect seemingly unrelated ideas."
+      ],
+      [
+        "Transformation",
+        "Reimagine familiar objects in unfamiliar ways."
+      ],
+      [
+        "Alternative realities",
+        "Explore hypothetical environments."
+      ],
+      [
+        "Metaphorical thinking",
+        "Express abstract ideas through imagery."
+      ],
+      [
+        "Creative constraints",
+        "Use limitations to stimulate invention."
+      ],
+      [
+        "Divergent thinking",
+        "Generate multiple creative directions."
+      ],
+      [
+        "Concept synthesis",
+        "Combine ideas into a coherent concept."
+      ],
+      [
+        "Human-led AI imagination",
+        "Define creative intention before generating outputs."
+      ]
+    ],
+    "6.2": [
+      [
+        "Proximity",
+        "Nearby objects tend to be perceived as a group."
+      ],
+      [
+        "Similarity",
+        "Similar elements tend to be grouped."
+      ],
+      [
+        "Closure",
+        "The mind tends to complete incomplete shapes."
+      ],
+      [
+        "Continuity",
+        "The eye tends to follow smooth paths."
+      ],
+      [
+        "Figure–ground",
+        "Perception separates subjects from backgrounds."
+      ],
+      [
+        "Common fate",
+        "Elements moving together tend to be grouped."
+      ],
+      [
+        "Prägnanz",
+        "Perception tends toward simple, stable interpretations."
+      ],
+      [
+        "Symmetry",
+        "Symmetrical elements may be perceived as related."
+      ],
+      [
+        "Common region",
+        "Elements within a shared boundary tend to be grouped."
+      ],
+      [
+        "Connectedness",
+        "Visually connected elements tend to be perceived as related."
+      ]
+    ]
+  }
+}

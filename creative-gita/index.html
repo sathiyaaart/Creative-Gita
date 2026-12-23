@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#000000"/>
+<link rel="icon" href="/gita.svg" />
+<title>The Creative Gita — Art Direction for the AI Era</title>
+<meta name="description" content="Explore seven elements of art direction in The Creative Gita. Try interactive visual studies and 100 creative exercises with pencil, camera or AI."/>
+<style>
+body{margin:0;background:#000;color:white}
+#opening{position:fixed;inset:0;background:black;z-index:30;display:grid;place-content:center;transition:opacity .28s;pointer-events:none}
+#opening>div{height:3px;display:flex;gap:4px}
+#opening i{width:19px;background:#dec9ff;animation:load 1s cubic-bezier(.7,0,.25,1) infinite alternate}
+#opening i:nth-child(2){animation-delay:.06s}#opening i:nth-child(3){animation-delay:.12s}#opening i:nth-child(4){animation-delay:.18s}#opening i:nth-child(5){animation-delay:.24s}#opening i:nth-child(6){animation-delay:.3s}#opening i:nth-child(7){animation-delay:.36s}
+@keyframes load{0%{opacity:.25;transform:scaleY(1)}45%{transform:scaleY(12);opacity:1}85%,100%{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){#opening{display:none}}
+</style>
+</head>
+<body>
+<div id="opening" aria-label="Loading" role="status"><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div id="root"></div>
+<noscript>Enable JavaScript to explore The Creative Gita.<style>#opening{display:none}</style></noscript>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
